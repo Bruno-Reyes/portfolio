@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ml",
+    "order": 1,
+    "group": "Machine learning & GenAI",
+    "items": [
+      "Python",
+      "scikit-learn",
+      "TensorFlow",
+      "NumPy",
+      "NLP",
+      "neural network design",
+      "LLMs (Amazon Bedrock, Azure OpenAI)",
+      "model evaluation and experimentation"
+    ]
+  },
+  {
+    "id": "cloud",
+    "order": 2,
+    "group": "Cloud & MLOps",
+    "items": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Infrastructure as Code (CloudFormation, Terraform)",
+      "CI/CD (GitHub Actions)",
+      "model deployment and monitoring",
+      "Docker",
+      "Linux"
+    ]
+  },
+  {
+    "id": "backend",
+    "order": 3,
+    "group": "Backend & web",
+    "items": [
+      "FastAPI",
+      "Django",
+      "REST APIs",
+      "microservices",
+      "Go",
+      "Node.js",
+      "React"
+    ]
+  },
+  {
+    "id": "data",
+    "order": 4,
+    "group": "Data",
+    "items": [
+      "SQL (PostgreSQL, MySQL)",
+      "NoSQL (MongoDB, Firebase)",
+      "ETL pipelines",
+      "data preprocessing"
+    ]
+  }
+]

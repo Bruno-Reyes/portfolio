@@ -1,0 +1,17 @@
+---
+interface Props {
+  start: Date;
+  end: Date | null;
+}
+
+const { start, end } = Astro.props;
+const fmt = (d: Date) =>
+  d.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+const iso = (d: Date) => d.toISOString().slice(0, 7);
+---
+
+<span class="when">
+  <time datetime={iso(start)}>{fmt(start)}</time>
+  {' – '}
+  {end ? <time datetime={iso(end)}>{fmt(end)}</time> : <span>present</span>}
+</span>
