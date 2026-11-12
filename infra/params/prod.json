@@ -1,0 +1,4 @@
+[
+  { "ParameterKey": "Env", "ParameterValue": "prod" },
+  { "ParameterKey": "CiRoleArn", "ParameterValue": "/lab/base/ci_role_arn_prod" }
+]
