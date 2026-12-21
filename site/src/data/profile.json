@@ -1,0 +1,29 @@
+{
+  "main": {
+    "name": "Bruno Reyes",
+    "fullName": "Uziel Bruno Reyes Garnelo",
+    "title": "AI Engineer",
+    "tagline": "Machine learning in production, on AWS and Azure.",
+    "summary": "Engineer with a background in machine learning, cloud-native architectures and production-grade ML systems. I turn business problems into data-driven solutions, deploy and monitor models in the cloud, and work across Data, Engineering and AI teams. Most interested in finance and tech, where AI has a direct effect on business outcomes.",
+    "location": "Mexico City",
+    "email": "garnelob@gmail.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/Bruno-Reyes" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/uziel-bruno-reyes-garnelo-b08330263/" }
+    ],
+    "education": [
+      {
+        "degree": "B.S. in Artificial Intelligence Engineering",
+        "institution": "Instituto Politécnico Nacional, ESCOM",
+        "detail": "Mexico City"
+      }
+    ],
+    "certifications": [
+      { "name": "AWS Certified Solutions Architect – Associate", "status": "in progress" }
+    ],
+    "languages": [
+      { "name": "Spanish", "level": "native" },
+      { "name": "English", "level": "professional working proficiency" }
+    ]
+  }
+}

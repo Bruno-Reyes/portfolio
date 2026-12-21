@@ -9,7 +9,7 @@ convenciones en `lab/03-convenciones.md`.
 ## Ramas y entornos
 
 Gitflow ([ADR-0006](../lab/decisiones/0006-gitflow-y-mapa-rama-entorno.md)). `main` es
-producción, `develop` es `dev.<dominio>`, el trabajo va en `feature/*`. **Nunca commit
+producción, `develop` es `dev.bruno-rg.dev`, el trabajo va en `feature/*`. **Nunca commit
 directo a `main` ni a `develop`**: todo entra por pull request.
 
 | Rama | Construye | Despliega |
