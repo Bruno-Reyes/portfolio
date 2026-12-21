@@ -4,7 +4,9 @@ start: 2026-09-01
 end: null
 summary: The site you are reading, deployed on AWS with CloudFormation, two isolated environments, keyless CI through GitHub OIDC and a reviewed change set for every change. Also my study ground for the Solutions Architect certification.
 tags: [AWS, CloudFormation, CloudFront, S3, IAM, OIDC, GitHub Actions, Astro]
-links: []
+links:
+  - label: Repository
+    url: https://github.com/Bruno-Reyes/portfolio
 order: 1
 ---
 
