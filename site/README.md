@@ -28,16 +28,23 @@ npm run preview      # serve dist/
 
 ## Deploying
 
-The pipeline (plan block 1f) is not written yet. Until then, a manual deploy to dev from a
-laptop with the `brunorg-developer` profile:
+The pipeline is not written yet. Until then, a manual deploy from a laptop. Production is
+deployed only from `main`, dev from `develop`. The bucket and distribution come from the
+stack outputs:
 
 ```bash
-npm run build:dev
-aws s3 sync dist/ s3://portfolio-dev-site-373823025164/ --delete --profile brunorg-developer \
+ENV=dev                      # or prod
+export AWS_PROFILE=brunorg-developer AWS_REGION=us-east-1
+out() { aws cloudformation describe-stacks --stack-name "portfolio-site-$ENV" \
+  --query "Stacks[0].Outputs[?OutputKey=='$1'].OutputValue" --output text; }
+BUCKET=$(out BucketName); DIST=$(out DistributionId)
+
+if [ "$ENV" = dev ]; then npm run build:dev; else npm run build; fi
+aws s3 sync dist/ "s3://$BUCKET/" --delete \
   --exclude '*' --include '_astro/*' --cache-control 'public, max-age=31536000, immutable'
-aws s3 sync dist/ s3://portfolio-dev-site-373823025164/ --delete --profile brunorg-developer \
+aws s3 sync dist/ "s3://$BUCKET/" --delete \
   --exclude '_astro/*' --cache-control 'public, max-age=300'
-aws cloudfront create-invalidation --distribution-id E3THVFJH203P2V --paths '/*' --profile brunorg-developer
+aws cloudfront create-invalidation --distribution-id "$DIST" --paths '/*'
 ```
 
 Hashed assets under `_astro/` are immutable; everything else is cached briefly.
